@@ -9,7 +9,12 @@
     "license": "LGPL-3",
     "author": "Salman Malik",
     "maintainer": "Salman Malik",
-    "images": ["static/description/banner.png"],
+    "images": [
+        "static/description/banner.png",
+        "static/description/preview_orbit_light.jpg",
+        "static/description/preview_orbit_dark.jpg",
+        "static/description/preview_mesh.jpg",
+    ],
     "depends": ["web"],
     "data": [
         "security/ir.model.access.csv",
