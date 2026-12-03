@@ -1,0 +1,439 @@
+/* SK Aurora - sign-in backdrop: palette of each theme (night by default,
+   --bright and --snow modifiers), the canvas layer and the themed card. */
+
+html:has(body.o_ska_auth),
+body.o_ska_auth {
+    --ska-sky-1: #1b2440;
+    --ska-sky-2: #0b0f1e;
+    --ska-sky-3: #060813;
+    --ska-scheme: dark;
+    --ska-panel: rgba(14, 19, 40, 0.68);
+    --ska-panel-edge: rgba(255, 255, 255, 0.14);
+    --ska-shade: rgba(0, 0, 0, 0.5);
+    --ska-ink: #e8ecff;
+    --ska-ink-rgb: 232, 236, 255;
+    --ska-title: #ffffff;
+    --ska-dim: rgba(232, 236, 255, 0.7);
+    --ska-href: #8ab4ff;
+    --ska-href-hover: #ffffff;
+    --ska-edge: rgba(255, 255, 255, 0.18);
+    --ska-entry: rgba(255, 255, 255, 0.08);
+    --ska-entry-on: rgba(255, 255, 255, 0.14);
+    --ska-entry-edge: rgba(255, 255, 255, 0.25);
+    --ska-entry-ink: #ffffff;
+    --ska-hint: rgba(232, 236, 255, 0.5);
+    --ska-autofill: rgba(30, 38, 70, 0.95);
+    --ska-glow: rgba(138, 180, 255, 0.25);
+    --ska-glow-edge: #8ab4ff;
+    --ska-frame-ink: rgba(255, 255, 255, 0.85);
+    --ska-frame-ink-on: #ffffff;
+    --ska-frame-edge: rgba(255, 255, 255, 0.08);
+    --ska-err-fill: rgba(220, 53, 69, 0.2);
+    --ska-err-edge: rgba(220, 53, 69, 0.5);
+    --ska-err-ink: #ffb4bc;
+    --ska-ok-fill: rgba(40, 167, 69, 0.2);
+    --ska-ok-ink: #b6f0c4;
+    --ska-cta: linear-gradient(135deg, #4285f4, #7b5cf0);
+}
+
+html:has(body.o_ska_auth--bright),
+body.o_ska_auth--bright {
+    --ska-sky-1: #f6f8ff;
+    --ska-sky-2: #e6eafa;
+    --ska-sky-3: #d7ddf3;
+    --ska-scheme: light;
+    --ska-panel: rgba(255, 255, 255, 0.78);
+    --ska-panel-edge: rgba(28, 34, 64, 0.1);
+    --ska-shade: rgba(40, 50, 100, 0.22);
+    --ska-ink: #1c2240;
+    --ska-ink-rgb: 28, 34, 64;
+    --ska-title: #0e1330;
+    --ska-dim: rgba(28, 34, 64, 0.65);
+    --ska-href: #3b5bdb;
+    --ska-href-hover: #1c2240;
+    --ska-edge: rgba(28, 34, 64, 0.16);
+    --ska-entry: rgba(255, 255, 255, 0.75);
+    --ska-entry-on: #ffffff;
+    --ska-entry-edge: rgba(28, 34, 64, 0.25);
+    --ska-entry-ink: #111633;
+    --ska-hint: rgba(28, 34, 64, 0.45);
+    --ska-autofill: rgba(255, 255, 255, 0.98);
+    --ska-glow: rgba(59, 91, 219, 0.2);
+    --ska-glow-edge: #3b5bdb;
+    --ska-frame-ink: rgba(28, 34, 64, 0.85);
+    --ska-frame-ink-on: #0e1330;
+    --ska-frame-edge: rgba(28, 34, 64, 0.1);
+    --ska-err-fill: rgba(220, 53, 69, 0.12);
+    --ska-err-edge: rgba(220, 53, 69, 0.4);
+    --ska-err-ink: #a61e2d;
+    --ska-ok-fill: rgba(40, 167, 69, 0.14);
+    --ska-ok-ink: #1b6b34;
+}
+
+html:has(body.o_ska_auth--snow),
+body.o_ska_auth--snow {
+    --ska-sky-1: #ffffff;
+    --ska-sky-2: #ffffff;
+    --ska-sky-3: #ffffff;
+    --ska-panel: rgba(255, 255, 255, 0.94);
+    --ska-panel-edge: rgba(60, 64, 67, 0.14);
+    --ska-shade: rgba(60, 64, 67, 0.16);
+    --ska-ink: #202124;
+    --ska-ink-rgb: 32, 33, 36;
+    --ska-title: #202124;
+    --ska-dim: #5f6368;
+    --ska-href: #1a73e8;
+    --ska-href-hover: #174ea6;
+    --ska-edge: rgba(60, 64, 67, 0.16);
+    --ska-entry: #ffffff;
+    --ska-entry-on: #ffffff;
+    --ska-entry-edge: rgba(60, 64, 67, 0.3);
+    --ska-entry-ink: #202124;
+    --ska-hint: rgba(60, 64, 67, 0.5);
+    --ska-glow: rgba(26, 115, 232, 0.2);
+    --ska-glow-edge: #1a73e8;
+    --ska-frame-ink: #3c4043;
+    --ska-frame-ink-on: #202124;
+    --ska-frame-edge: rgba(60, 64, 67, 0.1);
+    --ska-cta: #1a73e8;
+}
+
+html:has(body.o_ska_auth),
+body.o_ska_auth {
+    background: radial-gradient(ellipse at 50% 25%, var(--ska-sky-1) 0%, var(--ska-sky-2) 65%, var(--ska-sky-3) 100%) fixed !important;
+    min-height: 100vh;
+}
+
+.o_ska_stage_host {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.o_ska_stage {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.o_ska_orbit {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.o_ska_orbit_canvas {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.o_ska_mesh_canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+body.o_ska_auth #wrapwrap {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: transparent !important;
+}
+
+body.o_ska_auth #wrapwrap > main {
+    flex: 1 1 auto;
+}
+
+body.o_ska_auth main,
+body.o_ska_auth .oe_website_login_container {
+    background: transparent !important;
+}
+
+body.o_ska_auth header,
+body.o_ska_auth #top,
+body.o_ska_auth .o_header_standard,
+body.o_ska_auth .o_header_affixed,
+body.o_ska_auth header .navbar,
+body.o_ska_auth footer,
+body.o_ska_auth #footer,
+body.o_ska_auth .o_footer,
+body.o_ska_auth footer .o_colored_level {
+    background: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border-color: var(--ska-frame-edge) !important;
+}
+
+body.o_ska_auth header a:not(.btn-primary, .btn-secondary),
+body.o_ska_auth header .nav-link,
+body.o_ska_auth header .navbar-brand,
+body.o_ska_auth header .navbar-text,
+body.o_ska_auth footer,
+body.o_ska_auth footer * {
+    color: var(--ska-frame-ink) !important;
+}
+
+body.o_ska_auth header a:not(.btn-primary, .btn-secondary):hover,
+body.o_ska_auth footer a:hover {
+    color: var(--ska-frame-ink-on) !important;
+}
+
+body.o_ska_auth .card {
+    --bs-body-color: var(--ska-ink);
+    --bs-body-color-rgb: var(--ska-ink-rgb);
+    --bs-heading-color: var(--ska-title);
+    --bs-link-color: var(--ska-href);
+    --bs-link-hover-color: var(--ska-href-hover);
+    --bs-secondary-color: var(--ska-dim);
+    --bs-border-color: var(--ska-edge);
+    --bs-body-bg: transparent;
+    color-scheme: var(--ska-scheme);
+
+    background: var(--ska-panel) !important;
+    color: var(--ska-ink) !important;
+    border: 1px solid var(--ska-panel-edge) !important;
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    box-shadow: 0 20px 60px var(--ska-shade);
+    animation: o_ska_fade_up 0.7s ease both;
+}
+
+body.o_ska_auth .o_database_list.card {
+    background: transparent !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+}
+
+body.o_ska_auth .card label,
+body.o_ska_auth .card .form-label,
+body.o_ska_auth .card p,
+body.o_ska_auth .card span,
+body.o_ska_auth .card small,
+body.o_ska_auth .card h1,
+body.o_ska_auth .card h2,
+body.o_ska_auth .card h3,
+body.o_ska_auth .card h4,
+body.o_ska_auth .card .text-muted,
+body.o_ska_auth .card .text-secondary,
+body.o_ska_auth .card .text-body,
+body.o_ska_auth .card .text-dark,
+body.o_ska_auth .card .text-black,
+body.o_ska_auth .card .form-text {
+    color: var(--ska-ink) !important;
+}
+
+body.o_ska_auth .card .text-muted,
+body.o_ska_auth .card .form-text,
+body.o_ska_auth .card small {
+    color: var(--ska-dim) !important;
+}
+
+body.o_ska_auth .card a:not(.btn) {
+    color: var(--ska-href) !important;
+    text-decoration: none;
+}
+body.o_ska_auth .card a:not(.btn):hover,
+body.o_ska_auth .card a:not(.btn):focus {
+    color: var(--ska-href-hover) !important;
+    text-decoration: underline;
+}
+
+body.o_ska_auth .card .form-control,
+body.o_ska_auth .card .form-select,
+body.o_ska_auth .card input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
+body.o_ska_auth .card select,
+body.o_ska_auth .card textarea {
+    background-color: var(--ska-entry) !important;
+    color: var(--ska-entry-ink) !important;
+    border: 1px solid var(--ska-entry-edge) !important;
+    border-radius: 10px;
+}
+body.o_ska_auth .card .form-control:focus,
+body.o_ska_auth .card .form-select:focus,
+body.o_ska_auth .card input:focus,
+body.o_ska_auth .card select:focus {
+    background-color: var(--ska-entry-on) !important;
+    border-color: var(--ska-glow-edge) !important;
+    box-shadow: 0 0 0 3px var(--ska-glow) !important;
+    outline: none;
+}
+body.o_ska_auth .card ::placeholder {
+    color: var(--ska-hint) !important;
+    opacity: 1;
+}
+body.o_ska_auth .card select option {
+    color: #111111;
+    background: #ffffff;
+}
+body.o_ska_auth .card input:-webkit-autofill,
+body.o_ska_auth .card input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--ska-entry-ink) !important;
+    caret-color: var(--ska-entry-ink);
+    box-shadow: 0 0 0 1000px var(--ska-autofill) inset !important;
+    transition: background-color 9999s ease-out 0s;
+}
+
+body.o_ska_auth .card .btn-primary,
+body.o_ska_auth .card button[type="submit"].btn:not(.btn-link) {
+    background: var(--ska-cta) !important;
+    border: 0 !important;
+    color: #ffffff !important;
+    border-radius: 10px;
+}
+body.o_ska_auth .card .btn-primary:hover {
+    filter: brightness(1.12);
+}
+body.o_ska_auth .card .btn-secondary,
+body.o_ska_auth .card .btn-outline-secondary,
+body.o_ska_auth .card .btn-outline-primary,
+body.o_ska_auth .card .btn-light {
+    background: var(--ska-entry) !important;
+    border: 1px solid var(--ska-entry-edge) !important;
+    color: var(--ska-ink) !important;
+    border-radius: 10px;
+}
+body.o_ska_auth .card .btn-link {
+    color: var(--ska-href) !important;
+}
+
+body.o_ska_auth .card hr,
+body.o_ska_auth .card .border-top,
+body.o_ska_auth .card .border-bottom {
+    border-color: var(--ska-edge) !important;
+    opacity: 1;
+}
+body.o_ska_auth .card .alert {
+    background: var(--ska-entry) !important;
+    border: 1px solid var(--ska-edge) !important;
+}
+body.o_ska_auth .card .alert-danger {
+    background: var(--ska-err-fill) !important;
+    border-color: var(--ska-err-edge) !important;
+    color: var(--ska-err-ink) !important;
+}
+body.o_ska_auth .card .alert-success {
+    background: var(--ska-ok-fill) !important;
+    color: var(--ska-ok-ink) !important;
+}
+
+body.o_ska_auth .oe_website_login_container {
+    color-scheme: var(--ska-scheme);
+    color: var(--ska-ink);
+}
+body.o_ska_auth .oe_website_login_container :is(label, p, h1, h2, h3, h4) {
+    color: var(--ska-ink);
+}
+body.o_ska_auth .oe_website_login_container :is(.text-muted, small, em) {
+    color: var(--ska-dim) !important;
+}
+
+body.o_ska_auth .oe_website_login_container .btn-link,
+body.o_ska_auth .oe_website_login_container a:not(.btn, .list-group-item) {
+    color: var(--ska-href) !important;
+}
+body.o_ska_auth .oe_website_login_container .btn-link:is(:hover, :focus),
+body.o_ska_auth .oe_website_login_container a:not(.btn, .list-group-item):is(:hover, :focus) {
+    color: var(--ska-href-hover) !important;
+}
+
+body.o_ska_auth .oe_website_login_container .form-control {
+    background-color: var(--ska-entry) !important;
+    color: var(--ska-entry-ink) !important;
+    border: 1px solid var(--ska-entry-edge) !important;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+body.o_ska_auth .oe_website_login_container .form-control:focus {
+    background-color: var(--ska-entry-on) !important;
+    border-color: var(--ska-glow-edge) !important;
+    box-shadow: 0 0 0 3px var(--ska-glow) !important;
+}
+body.o_ska_auth .oe_website_login_container .form-control::placeholder {
+    color: var(--ska-dim) !important;
+    opacity: 1;
+}
+body.o_ska_auth .oe_website_login_container .form-control:-webkit-autofill {
+    -webkit-text-fill-color: var(--ska-entry-ink) !important;
+    caret-color: var(--ska-entry-ink);
+    box-shadow: 0 0 0 1000px var(--ska-autofill) inset !important;
+}
+
+body.o_ska_auth .oe_website_login_container .input-group > .btn {
+    background-color: var(--ska-entry) !important;
+    color: var(--ska-ink) !important;
+    border-color: var(--ska-entry-edge) !important;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+body.o_ska_auth .oe_website_login_container .input-group > .btn:hover {
+    background-color: var(--ska-entry-on) !important;
+}
+
+body.o_ska_auth .oe_website_login_container .list-group-item {
+    background-color: var(--ska-entry) !important;
+    color: var(--ska-ink) !important;
+    border-color: var(--ska-entry-edge) !important;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+body.o_ska_auth .oe_website_login_container .list-group-item:is(:hover, :focus) {
+    background-color: var(--ska-entry-on) !important;
+}
+body.o_ska_auth .oe_website_login_container .list-group-item .o_auth_oauth_provider_icon {
+    background-color: #ffffff;
+    border-radius: 50%;
+}
+body.o_ska_auth .oe_website_login_container .alert-danger {
+    background: var(--ska-err-fill) !important;
+    border-color: var(--ska-err-edge) !important;
+    color: var(--ska-err-ink) !important;
+}
+body.o_ska_auth .oe_website_login_container .alert-success {
+    background: var(--ska-ok-fill) !important;
+    border-color: var(--ska-edge) !important;
+    color: var(--ska-ok-ink) !important;
+}
+
+body.o_ska_auth footer .fa:is(.rounded-circle, .rounded, .rounded-0, .rounded-leaf) {
+    background-color: var(--ska-entry) !important;
+    color: var(--ska-frame-ink) !important;
+    border: 1px solid var(--ska-entry-edge);
+}
+body.o_ska_auth footer a:is(:hover, :focus) .fa:is(.rounded-circle, .rounded, .rounded-0, .rounded-leaf) {
+    background-color: var(--ska-entry-on) !important;
+    color: var(--ska-frame-ink-on) !important;
+    border-color: var(--ska-glow-edge);
+}
+
+body.o_ska_auth .card img[src*="company_logo"],
+body.o_ska_auth .card img[alt="Logo"] {
+    background: #ffffff;
+    padding: 8px 14px;
+    border-radius: 10px;
+}
+
+@keyframes o_ska_fade_up {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.o_ska_auth .card {
+        animation: none;
+    }
+}

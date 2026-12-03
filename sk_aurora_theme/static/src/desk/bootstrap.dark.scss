@@ -1,0 +1,42 @@
+// SK Aurora - Night web client: Bootstrap values that must not follow the
+// inverted $o-white / $o-black of palette.dark.scss.
+
+$_ska-raised: #1b2340;
+$_ska-raised-2: #28325a;
+$_ska-check: #3f6fd1;
+
+// Elevation
+$box-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.35) !default;
+$box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !default;
+$box-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.55) !default;
+
+// Overlays
+$modal-backdrop-bg: #000000 !default;
+$dropdown-bg: $_ska-raised !default;
+$dropdown-link-hover-bg: $_ska-raised-2 !default;
+$popover-bg: $_ska-raised !default;
+$toast-background-color: $_ska-raised !default;
+$tooltip-bg: $_ska-raised-2 !default;
+$tooltip-color: #ffffff !default;
+
+// Checkboxes and radios
+$form-check-input-checked-color: #ffffff !default;
+$form-check-input-checked-bg-color: $_ska-check !default;
+$form-check-input-checked-border-color: $_ska-check !default;
+
+// Subtle contextual colors (alerts, badges)
+$primary-bg-subtle: #1a2a57 !default;
+$primary-border-subtle: #2c4485 !default;
+$primary-text-emphasis: #b8d0ff !default;
+$info-bg-subtle: #10333f !default;
+$info-border-subtle: #1d5566 !default;
+$info-text-emphasis: #8fdcee !default;
+$success-bg-subtle: #123524 !default;
+$success-border-subtle: #1f5a3d !default;
+$success-text-emphasis: #8ce8b0 !default;
+$warning-bg-subtle: #3a3116 !default;
+$warning-border-subtle: #665514 !default;
+$warning-text-emphasis: #ffe08a !default;
+$danger-bg-subtle: #401a24 !default;
+$danger-border-subtle: #6e2b3a !default;
+$danger-text-emphasis: #ffb4bc !default;

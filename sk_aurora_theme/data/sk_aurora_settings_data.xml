@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sk_aurora_settings_main" model="sk.aurora.settings">
+        <field name="name">Aurora Theme</field>
+    </record>
+</odoo>

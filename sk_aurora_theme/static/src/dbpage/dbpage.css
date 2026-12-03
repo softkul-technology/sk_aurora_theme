@@ -1,0 +1,151 @@
+/* SK Aurora - database selector and manager (served next to backdrop.css). */
+
+body > .container > .row {
+    position: relative;
+    z-index: 1;
+    padding: 48px 0;
+}
+
+.o_database_list.card {
+    padding: 28px;
+}
+
+.o_database_list .list-group {
+    --bs-list-group-bg: transparent;
+}
+
+body.o_ska_auth .o_database_list .list-group-item {
+    border-color: var(--ska-edge);
+}
+
+body.o_ska_auth .modal-content {
+    color-scheme: var(--ska-scheme);
+    border-radius: 16px;
+}
+
+body.o_ska_auth:not(.o_ska_auth--bright) .modal-content {
+    --bs-body-color: #e8ecff;
+    --bs-secondary-color: rgba(232, 236, 255, 0.7);
+    --bs-body-bg: #1b2440;
+    --bs-tertiary-bg: #26304f;
+    --bs-border-color: rgba(255, 255, 255, 0.25);
+    --bs-modal-bg: #141a30;
+    --bs-modal-color: #e8ecff;
+    --bs-modal-header-border-color: rgba(255, 255, 255, 0.15);
+    --bs-modal-footer-border-color: rgba(255, 255, 255, 0.15);
+}
+
+body.o_ska_auth:not(.o_ska_auth--bright) .modal .btn-close {
+    filter: invert(1);
+}
+body.o_ska_auth:not(.o_ska_auth--bright) .modal .alert-warning {
+    --bs-alert-bg: #3a3116;
+    --bs-alert-color: #ffe69c;
+    --bs-alert-border-color: #665514;
+}
+
+body.o_ska_auth .card .alert-warning,
+body.o_ska_auth .card .alert-info {
+    color: var(--ska-ink) !important;
+}
+
+#o_ska_shell {
+    position: relative;
+    z-index: 1;
+}
+#o_ska_shell.o_ska_shell--duo {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 560px);
+}
+#o_ska_shell.o_ska_shell--single {
+    grid-template-columns: minmax(0, 560px);
+}
+#o_ska_shell .o_ska_panel {
+    display: block;
+    padding: clamp(24px, 4vw, 40px);
+}
+#o_ska_shell .o_ska_panel > img {
+    display: none !important; }
+
+#o_ska_shell .list-group {
+    max-height: 46vh;
+    margin-bottom: 18px;
+    overflow-y: auto;
+}
+#o_ska_shell .list-group-item {
+    flex: none;
+    flex-wrap: wrap;
+    gap: 0 10px;
+    padding: 0;
+}
+#o_ska_shell .list-group-item > a {
+    padding: 14px 18px;
+    font-weight: 600;
+    color: var(--ska-ink, #202124) !important;
+    overflow-wrap: anywhere;
+}
+#o_ska_shell .list-group-item:hover > a {
+    color: var(--ska-href, #1a73e8) !important;
+}
+#o_ska_shell .btn-group {
+    gap: 6px;
+    padding: 8px 12px;
+}
+#o_ska_shell .btn-group > .btn {
+    border-radius: 10px !important;
+}
+#o_ska_shell .d-flex.mt-2 {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+#o_ska_shell .d-flex.mt-2 > .btn {
+    flex: 1 1 140px;
+    min-height: 48px;
+    margin: 0 !important;
+}
+
+#o_ska_shell .d-flex.mt-2 > .btn-primary,
+#o_ska_shell form .btn-primary,
+.o_ska_dbpage .btn-primary {
+    color: #ffffff !important;
+    font-weight: 600;
+    border: 0 !important;
+    border-radius: 14px;
+    background: linear-gradient(
+        120deg,
+        color-mix(in srgb, var(--ska-tint-a, #4285f4) 80%, #000000),
+        color-mix(in srgb, var(--ska-tint-b, #7b5cf0) 80%, #000000)
+    ) !important;
+}
+.o_ska_dbpage .btn-primary:hover {
+    filter: brightness(1.1);
+}
+#o_ska_shell .btn-group > .btn-primary {
+    background: color-mix(in srgb, var(--ska-tint-a, #4285f4) 80%, #000000) !important;
+}
+.o_ska_dbpage .modal-content {
+    overflow: hidden;
+    border-radius: 24px !important;
+}
+.o_ska_dbpage .modal-header,
+.o_ska_dbpage .modal-body,
+.o_ska_dbpage .modal-footer {
+    padding: 20px 26px;
+}
+.o_ska_dbpage .modal :is(.form-control, .form-select) {
+    min-height: 46px;
+}
+.o_ska_dbpage .modal :is(.form-control, .form-select):focus {
+    border-color: var(--ska-tint-a, #4285f4);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ska-tint-a, #4285f4) 22%, transparent);
+}
+.o_ska_dbpage .modal-footer .btn {
+    min-width: 120px;
+    min-height: 46px;
+}
+
+@media (max-width: 899.98px) {
+    #o_ska_shell.o_ska_shell--duo,
+    #o_ska_shell.o_ska_shell--single {
+        grid-template-columns: minmax(0, 560px);
+    }
+}

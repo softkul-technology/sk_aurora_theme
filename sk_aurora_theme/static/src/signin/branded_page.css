@@ -1,0 +1,360 @@
+/* SK Aurora - branded sign-in layout (#o_ska_shell).
+   --ska-tint-a/b/c are written inline by the template; the id keeps these
+   rules above the generic ones of backdrop.css. */
+
+#o_ska_shell {
+    --ska-key: var(--ska-tint-a, #4285f4);
+    --ska-key-alt: var(--ska-tint-b, #7b5cf0);
+    --ska-well: color-mix(in srgb, var(--ska-title, #202124) 5%, transparent);
+    --ska-rule: color-mix(in srgb, var(--ska-title, #202124) 24%, transparent);
+
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(40px, 8vw, 120px);
+    min-height: 100vh;
+    min-height: 100dvh;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+#o_ska_shell.o_ska_shell--duo {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
+}
+
+#o_ska_shell.o_ska_shell--single {
+    grid-template-columns: minmax(0, 440px);
+    align-content: center;
+    gap: 32px;
+    text-align: center;
+}
+
+#o_ska_shell .o_ska_mark {
+    margin-bottom: clamp(24px, 5vh, 56px);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--ska-title, #202124);
+}
+
+#o_ska_shell.o_ska_shell--single .o_ska_mark {
+    margin-bottom: 20px;
+}
+
+#o_ska_shell .o_ska_logo {
+    max-width: 200px;
+    max-height: 64px;
+    padding: 8px 14px;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+#o_ska_shell .o_ska_lead h1 {
+    margin: 0 0 18px;
+    font-size: clamp(2.4rem, 5.4vw, 4.6rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+    color: var(--ska-title, #202124);
+}
+
+#o_ska_shell.o_ska_shell--single .o_ska_lead h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+#o_ska_shell .o_ska_lead p {
+    max-width: 46ch;
+    margin: 0;
+    font-size: clamp(1.02rem, 1.4vw, 1.22rem);
+    line-height: 1.6;
+    white-space: pre-line;
+    color: var(--ska-dim, #5f6368);
+}
+
+#o_ska_shell.o_ska_shell--single .o_ska_lead p {
+    margin: 0 auto;
+}
+
+#o_ska_shell .o_ska_panel {
+    position: relative;
+    width: 100%;
+    text-align: start;
+    border: 0 !important;
+    border-radius: 28px;
+    background: color-mix(in srgb, var(--ska-panel, #ffffff) 82%, transparent) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(1.4);
+    backdrop-filter: blur(22px) saturate(1.4);
+    box-shadow: 0 30px 80px -20px color-mix(in srgb, var(--ska-key-alt) 35%, var(--ska-shade, transparent));
+}
+
+#o_ska_shell .o_ska_panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1.5px;
+    border-radius: inherit;
+    background: linear-gradient(150deg, var(--ska-key), var(--ska-rule) 35%, var(--ska-rule) 65%, var(--ska-key-alt));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    pointer-events: none;
+}
+
+#o_ska_shell .o_ska_panel > .card-body {
+    background: transparent !important;
+    color: var(--ska-ink, #202124) !important;
+    padding: clamp(26px, 4vw, 44px);
+}
+
+#o_ska_shell .o_ska_caption {
+    margin: 0 0 26px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ska-title, #202124) !important;
+}
+
+#o_ska_shell .o_ska_caption .fa {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-inline-end: 14px;
+    font-size: 1.15rem;
+    vertical-align: middle;
+    border-radius: 14px;
+    color: #ffffff;
+    background: linear-gradient(
+        120deg,
+        color-mix(in srgb, var(--ska-key) 80%, #000000),
+        color-mix(in srgb, var(--ska-key-alt) 80%, #000000)
+    );
+}
+
+#o_ska_shell form,
+#o_ska_shell .oe_login_form {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+#o_ska_shell label {
+    margin-bottom: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+}
+
+#o_ska_shell input.form-control {
+    min-height: 50px;
+    padding: 10px 16px;
+    font-size: 1rem;
+    border: 1px solid var(--ska-rule) !important;
+    border-radius: 14px !important;
+    background-color: var(--ska-well) !important;
+    box-shadow: none;
+    transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+#o_ska_shell input.form-control::placeholder,
+#o_ska_shell .o_login_auth em {
+    color: var(--ska-dim, #5f6368) !important;
+    opacity: 1;
+}
+
+#o_ska_shell input.form-control:focus {
+    border-color: var(--ska-key) !important;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ska-key) 22%, transparent) !important;
+}
+
+#o_ska_shell .input-group {
+    position: relative;
+}
+
+#o_ska_shell .input-group:has(> .o_show_password) input.form-control {
+    padding-inline-end: 52px;
+}
+
+#o_ska_shell .input-group > .o_show_password {
+    position: absolute;
+    inset-block: 5px;
+    inset-inline-end: 5px;
+    z-index: 6;
+    width: 40px;
+    border: 0 !important;
+    border-radius: 10px !important;
+    background: transparent;
+    color: var(--ska-dim, #5f6368);
+}
+
+#o_ska_shell .input-group > .o_show_password:hover {
+    background: var(--ska-well);
+}
+
+#o_ska_shell .input-group:has(> a.btn) {
+    gap: 8px;
+}
+
+#o_ska_shell .input-group > a.btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--ska-rule) !important;
+    border-radius: 14px !important;
+    background: var(--ska-well);
+    color: var(--ska-ink, #202124) !important;
+}
+
+#o_ska_shell .oe_login_buttons > button[type="submit"].btn-primary {
+    min-height: 52px;
+    margin-top: 4px;
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #ffffff !important;
+    border: 0 !important;
+    border-radius: 14px;
+        background: linear-gradient(
+        120deg,
+        color-mix(in srgb, var(--ska-key) 80%, #000000),
+        color-mix(in srgb, var(--ska-key-alt) 80%, #000000)
+    ) !important;
+    box-shadow: 0 12px 28px -10px var(--ska-key);
+    transition: transform 0.18s, box-shadow 0.18s, filter 0.18s;
+}
+
+#o_ska_shell .oe_login_buttons > button[type="submit"].btn-primary:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+    box-shadow: 0 18px 36px -10px var(--ska-key);
+}
+
+#o_ska_shell .oe_login_buttons > button[type="submit"].btn-primary:active {
+    transform: none;
+}
+
+#o_ska_shell :is(a, button):focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--ska-key) 60%, transparent);
+    outline-offset: 2px;
+}
+
+#o_ska_shell .btn-link {
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--ska-href, #1a73e8) !important;
+}
+
+#o_ska_shell .btn-link:hover {
+    text-decoration: underline;
+}
+
+#o_ska_shell .btn-group:has(> [data-username]) {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+#o_ska_shell .btn-group:has(> [data-username]) > .btn.btn-primary {
+    flex: 0 1 auto;
+    margin: 0;
+    padding: 7px 18px;
+    font-weight: 600;
+    border: 1px solid var(--ska-rule) !important;
+    border-radius: 10px !important;
+    background: var(--ska-well) !important;
+    color: var(--ska-ink, #202124) !important;
+}
+
+#o_ska_shell .btn-group:has(> [data-username]) > .btn.btn-primary:is(:hover, :focus) {
+    border-color: var(--ska-key) !important;
+    color: var(--ska-href, #1a73e8) !important;
+    filter: none;
+}
+
+#o_ska_shell .list-group {
+    gap: 10px;
+    border-radius: 0;
+}
+
+#o_ska_shell .list-group-item {
+    min-height: 50px;
+    border: 1px solid var(--ska-rule) !important;
+    border-radius: 14px;
+    background: var(--ska-well) !important;
+    color: var(--ska-ink, #202124) !important;
+    transition: border-color 0.18s;
+}
+
+#o_ska_shell .list-group-item:hover {
+    border-color: var(--ska-key) !important;
+}
+
+#o_ska_shell .list-group-item img,
+#o_ska_shell .list-group-item i {
+    flex: none;
+}
+
+#o_ska_shell .alert {
+    border-radius: 14px;
+}
+
+@keyframes o_ska_lift {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+}
+
+#o_ska_shell .o_ska_lead > * {
+    animation: o_ska_lift 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+#o_ska_shell .o_ska_lead > :nth-child(2) {
+    animation-delay: 0.08s;
+}
+#o_ska_shell .o_ska_lead > :nth-child(3) {
+    animation-delay: 0.16s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #o_ska_shell .o_ska_lead > * {
+        animation: none;
+    }
+    #o_ska_shell * {
+        transition: none !important;
+    }
+}
+
+@media (min-width: 900px) {
+    #o_ska_shell.o_ska_shell--join.o_ska_shell--duo {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+    }
+    #o_ska_shell.o_ska_shell--join.o_ska_shell--single {
+        grid-template-columns: minmax(0, 520px);
+    }
+    #o_ska_shell .oe_signup_form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: end;
+        column-gap: 14px;
+    }
+    #o_ska_shell .oe_signup_form > :not(.field-password, .field-confirm_password) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 899.98px) {
+    #o_ska_shell.o_ska_shell--duo {
+        grid-template-columns: minmax(0, 440px);
+        align-content: center;
+        gap: 28px;
+    }
+    #o_ska_shell .o_ska_mark,
+    #o_ska_shell.o_ska_shell--single .o_ska_mark {
+        margin-bottom: 18px;
+    }
+    #o_ska_shell .o_ska_lead h1 {
+        margin-bottom: 8px;
+        font-size: 2.2rem;
+    }
+}

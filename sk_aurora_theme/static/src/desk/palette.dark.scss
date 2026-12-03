@@ -1,0 +1,117 @@
+// SK Aurora - Night web client. Read before Odoo's primary variables, and
+// only by the dark bundles. The tones match the dark sign-in page.
+
+$_ska-n0: #0b0f1e;
+$_ska-n1: #141a30;
+$_ska-n2: #1b2340;
+$_ska-n3: #28325a;
+$_ska-n4: #3a4671;
+$_ska-white: #ffffff;
+$_ska-text: #e8ecff;
+$_ska-text-soft: #8c97ba;
+$_ska-blue: #4f7fe0;
+$_ska-blue-fill: #3f6fd1;
+$_ska-blue-fill-hover: #3561bd;
+$_ska-blue-light: #8ab4ff;
+$_ska-picked: #24356b;
+
+$o-webclient-color-scheme: dark !default;
+
+// Odoo paints surfaces with "white" and strong text with "black": inverted here
+$o-white: $_ska-n1 !default;
+$o-black: $_ska-white !default;
+
+$o-gray-100: $_ska-n0 !default;
+$o-gray-200: $_ska-n2 !default;
+$o-gray-300: $_ska-n3 !default;
+$o-gray-400: $_ska-n4 !default;
+$o-gray-500: #5b678f !default;
+$o-gray-600: $_ska-text-soft !default;
+$o-gray-700: #b1bad8 !default;
+$o-gray-800: #ccd4ee !default;
+$o-gray-900: $_ska-text !default;
+
+// Brand and feedback colors
+$o-community-color: $_ska-blue !default;
+$o-brand-odoo: $_ska-n1 !default;
+$o-brand-primary: $_ska-blue !default;
+$o-brand-secondary: $_ska-text-soft !default;
+$o-brand-lightsecondary: $_ska-n2 !default;
+$o-action: $_ska-blue-light !default;
+$o-success: #35b369 !default;
+$o-info: #2fa9c4 !default;
+$o-warning: #e5a50a !default;
+$o-danger: #e5556a !default;
+$o-theme-text-colors: (
+    "success": #6fdc9a,
+    "info": #6fd0e6,
+    "warning": #f5c451,
+    "danger": #ff8f9f,
+) !default;
+
+// Text
+$o-main-text-color: $_ska-text !default;
+$o-main-color-muted: #a3adcf !default;
+$o-main-headings-color: $_ska-white !default;
+$o-main-link-color: $_ska-blue-light !default;
+$o-main-code-color: #ff8fc0 !default;
+
+// Surfaces
+$o-view-background-color: $_ska-n1 !default;
+$o-webclient-background-color: $_ska-n0 !default;
+$o-shadow-color: #000000 !default;
+$o-form-lightsecondary: $_ska-n4 !default;
+$o-form-separator-color: $_ska-n3 !default;
+
+// Selected / active states
+$o-component-active-color: $_ska-white !default;
+$o-component-active-bg: $_ska-picked !default;
+$o-component-active-border: $_ska-blue-light !default;
+$o-list-group-active-color: $_ska-white !default;
+$o-list-group-active-bg: $_ska-picked !default;
+$o-list-group-header-color: $_ska-n2 !default;
+
+// Top bar
+$o-navbar-background: $_ska-n1 !default;
+$o-navbar-border-bottom: 1px solid $_ska-n3 !default;
+$o-navbar-entry-color: $_ska-text !default;
+$o-navbar-entry-color--hover: $_ska-white !default;
+$o-navbar-entry-bg--hover: rgba($_ska-white, 0.1) !default;
+$o-navbar-badge-text-shadow: none !default;
+
+// Buttons: every variant shares the same pressed state
+$_ska-pressed: (
+    active-background: $_ska-picked,
+    active-border: $_ska-blue-light,
+    active-color: $_ska-white,
+);
+$o-btns-bs-override: () !default;
+$o-btns-bs-override: map-merge(
+    (
+        "primary": map-merge((
+            background: $_ska-blue-fill,
+            border: $_ska-blue-fill,
+            color: $_ska-white,
+            hover-background: $_ska-blue-fill-hover,
+            hover-border: $_ska-blue-fill-hover,
+            hover-color: $_ska-white,
+        ), $_ska-pressed),
+        "secondary": map-merge((
+            background: $_ska-n3,
+            border: $_ska-n3,
+            color: $_ska-text,
+            hover-background: $_ska-n4,
+            hover-border: $_ska-n4,
+            hover-color: $_ska-white,
+        ), $_ska-pressed),
+        "light": map-merge((
+            background: $_ska-n1,
+            border: $_ska-n1,
+            color: $_ska-text,
+            hover-background: $_ska-n3,
+            hover-border: $_ska-n3,
+            hover-color: $_ska-white,
+        ), $_ska-pressed),
+    ),
+    $o-btns-bs-override
+);

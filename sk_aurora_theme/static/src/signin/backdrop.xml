@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="sk_aurora_theme.SigninBackdrop">
+        <div class="o_ska_stage" aria-hidden="true">
+            <t t-if="state.on">
+                <t t-if="state.effect === 'orbit'">
+                    <OrbitField t-props="orbitProps"/>
+                </t>
+                <t t-else="">
+                    <MeshDrift t-props="meshProps"/>
+                </t>
+            </t>
+        </div>
+    </t>
+
+</templates>

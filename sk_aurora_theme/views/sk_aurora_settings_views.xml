@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sk_aurora_settings_form" model="ir.ui.view">
+        <field name="name">sk.aurora.settings.form</field>
+        <field name="model">sk.aurora.settings</field>
+        <field name="arch" type="xml">
+            <form string="Aurora Theme" create="0" delete="0">
+                <sheet>
+                    <notebook>
+                        <page name="ska_general" string="General">
+                            <group>
+                                <field name="name"/>
+                                <field name="bg_active"/>
+                                <field name="effect_type"/>
+                                <field name="palette_mode"/>
+                            </group>
+                        </page>
+                        <page name="ska_signin" string="Login Page">
+                            <group>
+                                <field name="signin_mode" widget="radio"/>
+                            </group>
+                            <group invisible="signin_mode != 'branded'">
+                                <field name="signin_layout"/>
+                                <field name="signin_headline"/>
+                                <field name="signin_tagline"/>
+                                <field name="signin_logo"/>
+                            </group>
+                        </page>
+                        <page name="ska_desk" string="Backend">
+                            <group>
+                                <field name="desk_theme"/>
+                                <field name="desk_topbar" widget="radio" invisible="not desk_theme"/>
+                            </group>
+                            <p class="text-muted">
+                                The backend uses the Theme of the General tab and the
+                                Colors of the Effects tab. Reload the browser after saving.
+                            </p>
+                        </page>
+                        <page name="ska_effects" string="Effects">
+                            <group invisible="effect_type != 'orbit'">
+                                <group string="Colors">
+                                    <field name="tint_a" widget="color"/>
+                                    <field name="tint_b" widget="color"/>
+                                    <field name="tint_c" widget="color"/>
+                                    <field name="tint_pattern"/>
+                                    <field name="tint_drift"/>
+                                </group>
+                                <group string="Particles">
+                                    <field name="dot_shape"/>
+                                    <field name="dot_total"/>
+                                    <field name="dot_scale"/>
+                                    <field name="dot_jitter"/>
+                                    <field name="depth_strength"/>
+                                    <field name="throb_rate"/>
+                                    <field name="dot_alpha"/>
+                                </group>
+                                <group string="Field and Motion">
+                                    <field name="pull_radius"/>
+                                    <field name="halo_radius"/>
+                                    <field name="ripple_rate"/>
+                                    <field name="ripple_height"/>
+                                    <field name="ripple_lobes"/>
+                                    <field name="chase_rate"/>
+                                    <field name="halo_focus"/>
+                                    <field name="idle_glow"/>
+                                    <field name="spin_rate"/>
+                                </group>
+                                <group string="Behaviour">
+                                    <field name="self_drive"/>
+                                    <field name="follow_pointer"/>
+                                    <field name="tap_blast"/>
+                                    <field name="entry_anim"/>
+                                </group>
+                            </group>
+                            <group string="Particle Network" invisible="effect_type != 'mesh'">
+                                <field name="mesh_limit"/>
+                                <field name="mesh_pace"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="sk_aurora_settings_action" model="ir.actions.act_window">
+        <field name="name">Aurora Theme</field>
+        <field name="res_model">sk.aurora.settings</field>
+        <field name="view_mode">form</field>
+        <field name="res_id" ref="sk_aurora_settings_main"/>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="sk_aurora_settings_menu"
+              name="Aurora Theme"
+              parent="base.menu_administration"
+              action="sk_aurora_settings_action"
+              groups="base.group_system"
+              sequence="90"/>
+</odoo>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="sk_aurora_theme.OrbitField">
+        <div class="o_ska_orbit" t-ref="box">
+            <canvas class="o_ska_orbit_canvas" t-ref="canvas" aria-hidden="true"/>
+        </div>
+    </t>
+
+    <t t-name="sk_aurora_theme.MeshDrift">
+        <canvas class="o_ska_mesh_canvas" t-ref="canvas" aria-hidden="true"/>
+    </t>
+
+</templates>

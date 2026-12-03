@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="sk_desk_bootstrap" inherit_id="web.webclient_bootstrap" name="Aurora Backend Theme">
+        <xpath expr="//t[@t-set='body_classname']" position="after">
+            <t t-set="ska_desk" t-value="request.env['sk.aurora.settings'].sk_desk_context()"/>
+            <t t-if="ska_desk">
+                <t t-set="body_classname" t-value="'%s %s' % (body_classname, ska_desk['body_class'])"/>
+                <t t-set="head">
+                    <t t-out="head"/>
+                    <style t-out="ska_desk['css']"/>
+                </t>
+            </t>
+        </xpath>
+    </template>
+</odoo>

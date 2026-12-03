@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- priority 40 keeps it after website (20), which rewrites the whole layout -->
+    <template id="sk_signin_layout" inherit_id="web.login_layout" name="Aurora Sign-in Page" priority="40">
+        <!-- Odoo's own layout is kept as the "else" branch -->
+        <xpath expr="t[@t-call]" position="attributes">
+            <attribute name="t-elif">not ska_ctx</attribute>
+        </xpath>
+        <xpath expr="t[@t-call]" position="before">
+            <t t-set="ska_ctx" t-value="request.env['sk.aurora.settings'].sk_signin_context()"/>
+            <t t-if="ska_ctx" t-call="web.frontend_layout">
+                <!-- classes set server side: the theme is right before any script runs -->
+                <t t-set="body_classname" t-value="ska_ctx['body_class']"/>
+                <t t-set="no_header" t-value="True"/>
+                <t t-set="no_footer" t-value="True"/>
+                <t t-set="no_copyright" t-value="True"/>
+                <t t-set="ska_route" t-value="request.httprequest.path"/>
+                <t t-set="ska_kind" t-value="'join' if ska_route.endswith('/web/signup') else ('recover' if ska_route.endswith('/web/reset_password') else 'signin')"/>
+                <div id="o_ska_shell"
+                     t-attf-class="o_ska_shell--{{ska_ctx['layout']}} o_ska_shell--{{ska_kind}}"
+                     t-att-style="ska_ctx['style']">
+                    <section class="o_ska_lead">
+                        <div class="o_ska_mark">
+                            <img t-if="ska_ctx['show_logo']" class="o_ska_logo" src="/web/binary/company_logo" t-att-alt="ska_ctx['company']"/>
+                            <span t-else="" t-out="ska_ctx['company']"/>
+                        </div>
+                        <t t-if="ska_kind == 'join'">
+                            <h1>Join us today</h1>
+                            <p>Create your account in less than a minute.</p>
+                        </t>
+                        <t t-elif="ska_kind == 'recover' and token">
+                            <h1>Almost there</h1>
+                            <p>Choose a new password to get back to your workspace.</p>
+                        </t>
+                        <t t-elif="ska_kind == 'recover'">
+                            <h1>Forgot your password?</h1>
+                            <p>Enter your email and we will send you a link to set a new one.</p>
+                        </t>
+                        <t t-else="">
+                            <h1 t-if="ska_ctx['title']" t-out="ska_ctx['title']"/>
+                            <p t-if="ska_ctx['subtitle']" t-out="ska_ctx['subtitle']"/>
+                        </t>
+                    </section>
+                    <section class="o_ska_panel card">
+                        <div class="card-body">
+                            <t t-if="ska_kind == 'join'">
+                                <h2 class="o_ska_caption"><i class="fa fa-user-plus" aria-hidden="true"/>Create your account</h2>
+                            </t>
+                            <t t-elif="ska_kind == 'recover'">
+                                <h2 class="o_ska_caption"><i class="fa fa-key" aria-hidden="true"/>Reset your password</h2>
+                            </t>
+                            <t t-elif="ska_route.endswith('/web/login')">
+                                <h2 class="o_ska_caption"><i class="fa fa-sign-in" aria-hidden="true"/>Sign in</h2>
+                            </t>
+                            <t t-out="0"/>
+                        </div>
+                    </section>
+                </div>
+            </t>
+        </xpath>
+    </template>
+</odoo>

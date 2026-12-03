@@ -1,0 +1,420 @@
+// SK Aurora - backend theme. Scoped to .o_ska_desk so that Odoo looks
+// exactly as usual when the option is off. The tint, key and href variables
+// are printed by views/desk_templates.xml.
+
+$_ska-stripe: linear-gradient(90deg, var(--ska-tint-a), var(--ska-tint-b), var(--ska-tint-c));
+
+.o_ska_desk {
+    --ska-round: 14px;
+    --ska-round-s: 10px;
+    --ska-sweep: linear-gradient(120deg, var(--ska-key), var(--ska-key-alt));
+    --ska-wash: color-mix(in srgb, var(--ska-tint-a) 10%, transparent);
+    --ska-wash-2: color-mix(in srgb, var(--ska-tint-a) 5%, transparent);
+    --ska-halo: 0 0 0 3px color-mix(in srgb, var(--ska-tint-a) 22%, transparent);
+    --ska-rule: color-mix(in srgb, #{$o-gray-900} 12%, transparent);
+    --ska-canvas: #{$o-webclient-background-color};
+    --ska-depth-1: 0 1px 2px rgba(60, 64, 67, 0.06), 0 6px 20px rgba(60, 64, 67, 0.07);
+    --ska-depth-2: 0 10px 28px rgba(60, 64, 67, 0.16);
+    --link-color: var(--ska-href);
+    --link-hover-color: var(--ska-href);
+
+    &.o_ska_desk--snow {
+        --ska-canvas: #f8f9fc;
+    }
+    &.o_ska_desk--mist {
+        --ska-canvas: linear-gradient(160deg, #f6f8ff, #e6eafa);
+    }
+    &.o_ska_desk--night {
+        --ska-canvas: radial-gradient(ellipse at 50% 0%, #16203d 0%, #0b0f1e 65%);
+        --ska-wash: color-mix(in srgb, var(--ska-tint-a) 20%, transparent);
+        --ska-wash-2: color-mix(in srgb, var(--ska-tint-a) 9%, transparent);
+        --ska-depth-1: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.28);
+        --ska-depth-2: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    background: var(--ska-canvas) fixed;
+
+    .o_action_manager,
+    .o_action,
+    .o_content,
+    .o_form_view,
+    .o_kanban_renderer,
+    .o_form_view_container,
+    .o_form_sheet_bg,
+    .o_kanban_group,
+    .o-mail-Form-chatter,
+    .o-mail-Chatter,
+    .o-mail-Chatter-top {
+        background-color: transparent !important;
+    }
+    .o_kanban_header,
+    .o-mail-Chatter-top {
+        background-color: transparent !important;
+        backdrop-filter: blur(12px);
+    }
+
+    ::selection {
+        color: #ffffff;
+        background: var(--ska-key);
+    }
+
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: color-mix(in srgb, var(--ska-tint-a) 40%, transparent) transparent;
+    }
+    .o_main_navbar {
+        border-bottom: 0;
+
+        .o_menu_sections .o_nav_entry,
+        .o_menu_sections .dropdown-toggle {
+            height: auto;
+            min-height: 32px;
+            margin: auto 2px;
+            line-height: 32px;
+            background: transparent;
+            border: 0;
+            border-radius: var(--ska-round-s);
+        }
+        .o_menu_sections,
+        .o_menu_systray {
+            align-items: center;
+        }
+        .o_menu_brand {
+            font-weight: 700;
+            background: transparent;
+        }
+        .o_menu_systray,
+        .o_menu_systray .dropdown-toggle,
+        .o_menu_systray button {
+            background-color: transparent;
+        }
+    }
+
+    &.o_ska_bar--blend .o_main_navbar {
+        --NavBar-entry-color: rgba(255, 255, 255, 0.92);
+        --NavBar-entry-color--hover: #ffffff;
+        --NavBar-entry-color--active: #ffffff;
+        --NavBar-brand-color: #ffffff;
+        background: var(--ska-sweep);
+        box-shadow: 0 4px 18px color-mix(in srgb, var(--ska-key) 28%, transparent);
+
+        .o_grid_apps_menu__button,
+        .o_menu_systray .oi,
+        .o_menu_systray .fa {
+            color: #ffffff;
+        }
+        .o_menu_sections :is(.o_nav_entry, .dropdown-toggle):is(:hover, :focus, .show) {
+            background: rgba(255, 255, 255, 0.18);
+        }
+        .o_menu_systray button:hover,
+        .o_grid_apps_menu__button:hover {
+            background-color: rgba(255, 255, 255, 0.18);
+        }
+    }
+
+    &.o_ska_bar--plain .o_main_navbar {
+        --NavBar-entry-color: #{$o-gray-800};
+        --NavBar-entry-color--hover: var(--ska-href);
+        --NavBar-entry-color--active: var(--ska-href);
+        --NavBar-brand-color: #{$o-gray-900};
+        position: relative;
+        background: $o-view-background-color;
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: auto 0 0;
+            height: 2px;
+            background: $_ska-stripe;
+            pointer-events: none;
+        }
+        .o_grid_apps_menu__button,
+        .o_menu_systray .oi,
+        .o_menu_systray .fa {
+            color: $o-gray-800;
+        }
+        .o_menu_sections :is(.o_nav_entry, .dropdown-toggle):is(:hover, :focus, .show),
+        .o_menu_systray button:hover,
+        .o_grid_apps_menu__button:hover {
+            background: var(--ska-wash);
+        }
+    }
+    .o_grid_apps_menu.o_grid_apps_menu[data-theme] {
+        --app-menu-background:
+            radial-gradient(circle at 12% 18%, color-mix(in srgb, var(--ska-tint-a) 22%, transparent), transparent 42%),
+            radial-gradient(circle at 88% 24%, color-mix(in srgb, var(--ska-tint-b) 18%, transparent), transparent 42%),
+            radial-gradient(circle at 55% 95%, color-mix(in srgb, var(--ska-tint-c) 18%, transparent), transparent 45%),
+            #{$o-view-background-color};
+        --app-menu-text-color: #{$o-gray-900};
+        --app-menu-text-shadow: none;
+        --app-menu-hover-background: var(--ska-wash);
+    }
+    .o_grid_apps_menu .o-app-menu-item {
+        border-radius: var(--ska-round);
+
+        &__icon {
+            background-color: #ffffff;
+            border-radius: 18px;
+            box-shadow: var(--ska-depth-1);
+        }
+        &__name {
+            font-weight: 500;
+        }
+    }
+    .app-menu-container .search-container .search-input {
+        background-color: $o-view-background-color;
+        border: 1px solid var(--ska-rule);
+        border-radius: var(--ska-round);
+
+        .form-control,
+        .search-icon {
+            color: $o-gray-900;
+        }
+    }
+    .btn {
+        border-radius: var(--ska-round-s);
+    }
+    .btn-group > .btn:not(:last-child):not(.dropdown-toggle),
+    .input-group > .btn:not(:last-child) {
+        border-start-end-radius: 0;
+        border-end-end-radius: 0;
+    }
+    .btn-group > .btn:not(:first-child),
+    .input-group > .btn:not(:first-child) {
+        border-start-start-radius: 0;
+        border-end-start-radius: 0;
+    }
+    .btn-primary {
+        --btn-color: #ffffff;
+        --btn-hover-color: #ffffff;
+        --btn-active-color: #ffffff;
+        --btn-disabled-color: #ffffff;
+        --btn-bg: var(--ska-key);
+        --btn-border-color: transparent;
+        --btn-hover-bg: var(--ska-key);
+        --btn-hover-border-color: transparent;
+        --btn-active-bg: var(--ska-key);
+        --btn-active-border-color: transparent;
+        --btn-disabled-bg: var(--ska-key);
+        background-image: var(--ska-sweep);
+        background-origin: border-box;
+
+        &:not(:disabled):hover {
+            filter: brightness(1.08);
+            box-shadow: 0 6px 16px color-mix(in srgb, var(--ska-key) 32%, transparent);
+        }
+    }
+    .btn-outline-primary {
+        --btn-color: var(--ska-href);
+        --btn-border-color: var(--ska-href);
+        --btn-hover-bg: var(--ska-key);
+        --btn-hover-color: #ffffff;
+        --btn-hover-border-color: var(--ska-key);
+        --btn-active-bg: var(--ska-key);
+        --btn-active-color: #ffffff;
+    }
+    .btn-link,
+    .oe_link {
+        --btn-color: var(--ska-href);
+        --btn-hover-color: var(--ska-href);
+    }
+    .btn-secondary,
+    .btn-light,
+    .btn-outline-secondary {
+        --btn-active-bg: var(--ska-wash);
+        --btn-active-border-color: var(--ska-href);
+        --btn-active-color: #{$o-black};
+    }
+    .btn:focus-visible {
+        box-shadow: var(--ska-halo);
+    }
+    .text-primary,
+    .text-action,
+    .o_form_uri,
+    .o_field_x2many_list_row_add a,
+    .o_list_renderer td > a[role="button"],
+    .breadcrumb-item a,
+    .o_back_button a {
+        color: var(--ska-href) !important;
+    }
+    .bg-primary,
+    .text-bg-primary {
+        color: #ffffff !important;
+        background-color: var(--ska-key) !important;
+    }
+    .o_control_panel {
+        --ControlPanel-border-bottom: 1px solid var(--ska-rule);
+        background-color: color-mix(in srgb, #{$o-view-background-color} 88%, transparent);
+    }
+    .o_searchview {
+        border-start-start-radius: var(--ska-round-s);
+        border-end-start-radius: var(--ska-round-s);
+        background-color: $o-view-background-color;
+
+        &:focus-within {
+            border-color: var(--ska-href);
+        }
+        .o_searchview_facet .o_searchview_facet_label {
+            color: #ffffff !important;
+            background: var(--ska-key) !important;
+        }
+    }
+    .o_search_panel .list-group-item .active,
+    .o_search_panel .active > header {
+        color: $o-black;
+        background-color: var(--ska-wash);
+        border-radius: var(--ska-round-s);
+    }
+    .o_list_renderer {
+        --ListRenderer-thead-bg-color: #{mix($o-view-background-color, $o-webclient-background-color, 50%)};
+    }
+    .o_list_view .o_list_renderer {
+        .o_list_table thead th {
+            font-weight: 600;
+            border-bottom: 2px solid var(--ska-wash);
+        }
+        .o_data_row:hover > td {
+            background-image: linear-gradient(var(--ska-wash-2), var(--ska-wash-2));
+        }
+        .o_data_row.o_data_row_selected > td {
+            background-image: linear-gradient(var(--ska-wash), var(--ska-wash));
+        }
+    }
+    .o_kanban_record:not(.o_kanban_ghost) {
+        border-color: var(--ska-rule);
+        border-radius: var(--ska-round);
+        box-shadow: var(--ska-depth-1);
+        transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+
+        &:hover {
+            border-color: color-mix(in srgb, var(--ska-tint-a) 55%, transparent);
+            box-shadow: var(--ska-depth-2);
+            transform: translateY(-2px);
+        }
+    }
+    .o_kanban_record:not(.o_kanban_ghost) > aside:first-child:not(:last-child) {
+        overflow: hidden;
+        border-start-start-radius: calc(var(--ska-round) - 1px);
+        border-end-start-radius: calc(var(--ska-round) - 1px);
+    }
+    .o_kanban_renderer.o_kanban_grouped .o_kanban_record:not(.o_kanban_ghost) {
+        margin-bottom: 8px;
+    }
+    .o_form_view .o_form_sheet {
+        border: 1px solid var(--ska-rule);
+        border-radius: var(--ska-round);
+        box-shadow: var(--ska-depth-1);
+    }
+    .o_field_widget .o_input:focus,
+    .form-control:focus,
+    .form-select:focus {
+        border-color: var(--ska-href);
+    }
+    ::placeholder {
+        color: $o-gray-600 !important;
+        opacity: 1;
+    }
+    .form-check-input {
+        &:not(:checked) {
+            border-color: $o-gray-500;
+        }
+        &:checked {
+            background-color: var(--ska-key);
+            border-color: var(--ska-key);
+        }
+        &:focus {
+            border-color: var(--ska-href);
+            box-shadow: var(--ska-halo);
+        }
+    }
+    .o_notebook {
+        --Notebook__link-border-top-color--active: var(--ska-href);
+
+        .nav-link.active {
+            font-weight: 600;
+            color: var(--ska-href);
+        }
+    }
+    .oe_stat_button {
+        .o_button_icon {
+            color: var(--ska-href);
+        }
+    }
+    .o_statusbar_status {
+        --o-statusbar-radius: var(--ska-round-s);
+
+        > .o_arrow_button.o_arrow_button_current,
+        > .o_arrow_button.o_arrow_button_current:disabled {
+            color: #ffffff;
+            background: var(--ska-sweep);
+
+            &::before {
+                background-color: transparent;
+            }
+        }
+    }
+    .o_horizontal_separator {
+        color: var(--ska-href);
+    }
+    .o_setting_container .settings_tab .tab.selected,
+    .o_setting_container .settings_tab .selected {
+        color: $o-black;
+        background-color: var(--ska-wash);
+        box-shadow: inset 3px 0 0 var(--ska-href);
+    }
+    .dropdown-menu,
+    .o_popover,
+    .popover {
+        border-color: var(--ska-rule);
+        box-shadow: var(--ska-depth-2);
+    }
+    .dropdown-menu:not(.app-menu-container) {
+        border-radius: var(--ska-round-s);
+    }
+    .dropdown-item {
+        &:hover,
+        &:focus,
+        &.focus {
+            background-color: var(--ska-wash);
+        }
+        &.active,
+        &.selected {
+            color: $o-black;
+            background-color: var(--ska-wash);
+        }
+    }
+    .modal-content {
+        overflow: hidden;
+        border: 1px solid var(--ska-rule);
+        border-radius: var(--ska-round);
+        box-shadow: var(--ska-depth-2);
+    }
+    .modal-header {
+        position: relative;
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0 0 auto;
+            height: 3px;
+            background: $_ska-stripe;
+        }
+    }
+    .o_notification {
+        border-radius: var(--ska-round-s);
+        box-shadow: var(--ska-depth-2);
+    }
+    @include media-breakpoint-down(md) {
+        .o_form_view .o_form_sheet {
+            border-radius: 0;
+        }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .o_kanban_record:not(.o_kanban_ghost) {
+            transition: none;
+
+            &:hover {
+                transform: none;
+            }
+        }
+    }
+}
