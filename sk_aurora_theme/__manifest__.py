@@ -11,6 +11,7 @@
     "support": "softkultechnology@gmail.com",
     "maintainer": "Softkul Technology",
     "images": [
+        "static/description/cover.gif",
         "static/description/banner.gif",
         "static/description/preview_app_menu.png",
         "static/description/preview_login_custom.png",
