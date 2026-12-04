@@ -2,7 +2,7 @@
 SK Aurora Theme
 ================
 
-.. image:: static/description/banner.png
+.. image:: static/description/banner.gif
    :alt: SK Aurora Theme
 
 Interactive particle backgrounds for the Odoo login, sign-up, password
@@ -12,7 +12,7 @@ backend theme (light or dark), all configured from one settings form.
 * Odoo version: 19.0
 * Depends on: ``web``
 * License: LGPL-3
-* Author: Salman Malik
+* Author: Softkul Technology
 
 .. contents::
    :local:
@@ -116,6 +116,7 @@ Troubleshooting
 Credits
 =======
 
-* Author and maintainer: Salman Malik
+* Author: Softkul Technology
+* Maintainer: Softkul Technology
 * The Orbit Field effect is an OWL adaptation of the "Antigravity"
   component of React Bits (https://reactbits.dev).
