@@ -1,9 +1,9 @@
 # Copyright 2026 Salman Malik
 # License LGPL-3 (https://www.gnu.org/licenses/lgpl).
 {
-    "name": "Aurora Login & Backend Theme",
-    "summary": "Themed backend plus login, sign up, password reset and database "
-    "pages with interactive OWL backgrounds",
+    "name": "Aurora Backend Theme",
+    "summary": "Modern Odoo backend theme with light & dark mode, custom colors, "
+    "gradient top bar, app menu styling & interactive login pages",
     "version": "19.0.1.0.0",
     "category": "Themes/Backend",
     "license": "LGPL-3",
@@ -12,7 +12,7 @@
     "maintainer": "Softkul Technology",
     "images": [
         "static/description/cover.gif",
-        "static/description/banner.gif",
+        "static/description/banner.png",
         "static/description/preview_app_menu.png",
         "static/description/preview_login_custom.png",
         "static/description/preview_login_default.png",
