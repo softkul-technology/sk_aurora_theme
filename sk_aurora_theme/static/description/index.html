@@ -1,60 +1,88 @@
-<section class="container" style="max-width:1080px;padding:20px 12px;font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;color:#1c2240;">
+<section style="max-width:1080px;margin:0 auto;padding:24px 14px;background-color:#ffffff;color:#1c2240;font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.6;">
+
+    <!-- =========================================================
+         Every block sets its own background-color AND text color,
+         so the page stays readable on the white Odoo Apps Store
+         (gradients are only decoration on top of a solid colour).
+         ========================================================= -->
 
     <!-- ============================ Hero ============================ -->
-    <div style="text-align:center;padding:22px 22px 24px;border-radius:24px;border:1px solid #e6e4ff;background:linear-gradient(160deg,#f3f1ff 0%,#ffffff 55%,#eefaff 100%);box-shadow:0 14px 40px rgba(48,56,110,.10);">
-        <div style="margin-bottom:22px;">
-            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background:#5b4bff;color:#fff;font-size:13px;font-weight:600;">Odoo 19</span>
-            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #dfe3f2;color:#1c2240;font-size:13px;font-weight:600;">Community &amp; Enterprise</span>
-            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #dfe3f2;color:#1c2240;font-size:13px;font-weight:600;">Depends on web only</span>
-            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid #dfe3f2;color:#1c2240;font-size:13px;font-weight:600;">LGPL-3</span>
+    <div style="text-align:center;padding:30px 24px 28px;border-radius:24px;border:1px solid #d9d5ff;background-color:#f3f1ff;background-image:linear-gradient(160deg,#ece8ff 0%,#f7f6ff 55%,#e6f7fd 100%);">
+        <div style="margin-bottom:16px;">
+            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background-color:#4a3aeb;color:#ffffff;font-size:13px;font-weight:700;">Odoo 19</span>
+            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background-color:#ffffff;border:1px solid #c9cfe6;color:#1c2240;font-size:13px;font-weight:700;">Community &amp; Enterprise</span>
+            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background-color:#ffffff;border:1px solid #c9cfe6;color:#1c2240;font-size:13px;font-weight:700;">Depends on web only</span>
+            <span style="display:inline-block;margin:3px;padding:6px 14px;border-radius:999px;background-color:#ffffff;border:1px solid #c9cfe6;color:#1c2240;font-size:13px;font-weight:700;">LGPL-3</span>
         </div>
-        <img src="banner.gif" alt="SK Aurora Theme login page" class="img-fluid" style="max-width:100%;border-radius:16px;box-shadow:0 16px 36px rgba(35,40,90,.18);"/>
+        <h1 style="margin:0 0 10px;font-size:38px;font-weight:800;line-height:1.2;letter-spacing:-.02em;color:#1c2240;">Aurora Backend Theme</h1>
+        <p style="max-width:760px;margin:0 auto 22px;font-size:17px;color:#3d4670;">
+            A modern look for the whole Odoo backend: <b style="color:#1c2240;">light and dark mode</b>, your own
+            <b style="color:#1c2240;">brand colors</b>, a gradient top bar, a themed app menu and
+            <b style="color:#1c2240;">interactive animated login pages</b>. All of it is set up from one settings screen.
+        </p>
+        <img src="banner.gif" alt="Aurora Backend Theme animated login page" style="max-width:100%;height:auto;border-radius:16px;border:1px solid #d9d5ff;"/>
+    </div>
+
+    <!-- ========================= Why Aurora ========================= -->
+    <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;">
+        <div style="flex:1 1 300px;padding:22px;border-radius:16px;border:1px solid #f3c6d2;background-color:#fff4f7;">
+            <p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#c0183a;">The problem</p>
+            <h3 style="margin:0 0 8px;font-size:21px;font-weight:800;color:#1c2240;">Odoo looks the same everywhere</h3>
+            <p style="margin:0;color:#3d4670;">The stock backend and login page carry no brand identity, dark mode needs extra
+                work, and most themes change only a few colors or break the sign-in page.</p>
+        </div>
+        <div style="flex:1 1 300px;padding:22px;border-radius:16px;border:1px solid #bfe9c9;background-color:#f1fbf3;">
+            <p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#13803a;">The solution</p>
+            <h3 style="margin:0 0 8px;font-size:21px;font-weight:800;color:#1c2240;">One module, a fully branded Odoo</h3>
+            <p style="margin:0;color:#3d4670;">Aurora themes the backend, the app menu, the login, sign-up and password reset pages and
+                even the database manager, using your colors, without touching a line of code.</p>
+        </div>
     </div>
 
     <!-- ===================== App menu dashboard ===================== -->
-    <div style="margin-top:36px;padding:26px;border-radius:22px;background:linear-gradient(135deg,#1c1f3d 0%,#2b2466 100%);box-shadow:0 18px 44px rgba(28,31,61,.28);">
-        <div class="row" style="align-items:center;">
-            <div class="col-lg-4" style="margin-bottom:16px;">
-                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12);color:#c9c2ff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Works with web_responsive</span>
-                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;color:#ffffff;letter-spacing:-.02em;">Themed app menu dashboard</h2>
-                <p style="margin:0;color:#c3c7e6;font-size:15px;line-height:1.6;">
-                    Use it together with the OCA <b style="color:#fff;">web_responsive</b> module: the full-screen
-                    app menu, top bar, buttons and forms all pick up your Aurora colors, in light or dark.
+    <div style="margin-top:28px;padding:26px;border-radius:22px;background-color:#1c1f3d;background-image:linear-gradient(135deg,#1c1f3d 0%,#2b2466 100%);">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;">
+            <div style="flex:1 1 280px;">
+                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background-color:#3a3480;color:#ffffff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;">Works with web_responsive</span>
+                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;letter-spacing:-.02em;color:#ffffff;">Themed app menu dashboard</h2>
+                <p style="margin:0;font-size:15px;color:#e4e6f7;">
+                    Use it together with the OCA <b style="color:#ffffff;">web_responsive</b> module: the full-screen
+                    app menu, top bar, buttons and forms all pick up your Aurora colors, in light or dark mode.
                 </p>
             </div>
-            <div class="col-lg-8">
-                <img src="preview_app_menu.png" alt="Aurora backend with the web_responsive app menu dashboard" class="img-fluid" style="width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 34px rgba(0,0,0,.35);"/>
+            <div style="flex:2 1 460px;">
+                <img src="preview_app_menu.png" alt="Aurora backend with the web_responsive app menu dashboard" style="width:100%;height:auto;border-radius:14px;border:1px solid #4a4f80;"/>
             </div>
         </div>
     </div>
 
     <!-- ===================== Custom login page ===================== -->
-    <div style="margin-top:22px;padding:26px;border-radius:22px;border:1px solid #ffe0ea;background:linear-gradient(135deg,#fff4f7 0%,#ffffff 55%,#f1f5ff 100%);box-shadow:0 14px 36px rgba(48,56,110,.10);">
-        <div class="row" style="align-items:center;">
-            <div class="col-lg-4" style="margin-bottom:16px;">
-                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background:#ffe3ec;color:#e52148;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Custom login page</span>
-                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;color:#1c2240;letter-spacing:-.02em;">A branded welcome</h2>
-                <p style="margin:0;color:#5b678f;font-size:15px;line-height:1.6;">
-                    Switch to <b style="color:#1c2240;">Custom Login Page</b> for a glass sign-in card, your logo, title and subtitle,
+    <div style="margin-top:22px;padding:26px;border-radius:22px;border:1px solid #f3c6d2;background-color:#fff4f7;">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;">
+            <div style="flex:1 1 280px;">
+                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background-color:#c0183a;color:#ffffff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;">Custom login page</span>
+                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;letter-spacing:-.02em;color:#1c2240;">A branded welcome</h2>
+                <p style="margin:0;font-size:15px;color:#3d4670;">
+                    Choose <b style="color:#1c2240;">Custom Login Page</b> for a glass sign-in card with your logo, title and subtitle,
                     and a gradient button in your colors. Centered or split layout, also on sign-up and password reset.
                 </p>
             </div>
-            <div class="col-lg-8" style="margin-bottom:16px;">
-                <img src="preview_login_custom.png" alt="Custom Aurora login page, text left and card right" class="img-fluid" style="width:100%;border-radius:14px;border:1px solid #e3e7f5;box-shadow:0 14px 34px rgba(35,40,90,.16);"/>
+            <div style="flex:2 1 460px;">
+                <img src="preview_login_custom.png" alt="Custom Aurora login page, text left and card right" style="width:100%;height:auto;border-radius:14px;border:1px solid #d6dbee;"/>
             </div>
         </div>
     </div>
 
     <!-- ===================== Default login page ===================== -->
-    <div style="margin-top:22px;padding:26px;border-radius:22px;border:1px solid #e6e4ff;background:linear-gradient(135deg,#f6f4ff 0%,#ffffff 60%,#eefaff 100%);box-shadow:0 14px 36px rgba(48,56,110,.10);">
-        <div class="row" style="align-items:center;">
-            <div class="col-lg-8" style="margin-bottom:16px;">
-                <img src="preview_login_default.png" alt="Default Odoo login page with the Aurora Orbit Field background" class="img-fluid" style="width:100%;border-radius:14px;border:1px solid #e3e7f5;box-shadow:0 14px 34px rgba(35,40,90,.16);"/>
+    <div style="margin-top:22px;padding:26px;border-radius:22px;border:1px solid #d9d5ff;background-color:#f3f1ff;">
+        <div style="display:flex;flex-wrap:wrap-reverse;align-items:center;gap:22px;">
+            <div style="flex:2 1 460px;">
+                <img src="preview_login_default.png" alt="Default Odoo login page with the Aurora Orbit Field background" style="width:100%;height:auto;border-radius:14px;border:1px solid #d6dbee;"/>
             </div>
-            <div class="col-lg-4" style="margin-bottom:16px;">
-                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background:#ece9ff;color:#5b4bff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Default Odoo login</span>
-                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;color:#1c2240;letter-spacing:-.02em;">Keep your login, add the motion</h2>
-                <p style="margin:0;color:#5b678f;font-size:15px;line-height:1.6;">
+            <div style="flex:1 1 280px;">
+                <span style="display:inline-block;padding:4px 12px;border-radius:999px;background-color:#4a3aeb;color:#ffffff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;">Default Odoo login</span>
+                <h2 style="margin:12px 0 8px;font-size:26px;font-weight:800;letter-spacing:-.02em;color:#1c2240;">Keep your login, add the motion</h2>
+                <p style="margin:0;font-size:15px;color:#3d4670;">
                     Prefer Odoo's own form? Choose <b style="color:#1c2240;">Default Odoo Login Page</b> and Aurora only adds the
                     interactive background, even inside your website header and footer.
                 </p>
@@ -63,131 +91,151 @@
     </div>
 
     <!-- ========================== Features ========================== -->
-    <h2 style="text-align:center;margin:44px 0 20px;font-size:26px;font-weight:800;letter-spacing:-.02em;">Everything in one module</h2>
-    <div class="row">
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #5b4bff;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Orbit Field</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">WebGL2 particles ring the pointer. Hold to charge, release to burst.</p>
-            </div>
+    <h2 style="text-align:center;margin:44px 0 6px;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#1c2240;">Everything in one module</h2>
+    <p style="text-align:center;margin:0 0 20px;color:#3d4670;">No extra dependencies. Install it, pick your colors, done.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;">
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #4a3aeb;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Orbit Field</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">WebGL2 particles ring the pointer. Hold to charge, release to burst.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #00b3d6;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Drifting Mesh</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Light Canvas 2D network. Also the automatic fallback without WebGL2.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #0089a8;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Drifting Mesh</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">A light Canvas 2D network. Also the automatic fallback when WebGL2 is missing.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #ff5fa2;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Branded login</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Glass card, split layout, title, subtitle and logo on login, sign-up and reset.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #d6337a;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Branded login</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">Glass card, split layout, title, subtitle and logo on login, sign-up and reset.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #ffb020;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Matching backend</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Gradient or clean top bar, themed views and a full dark mode. Colors meet WCAG AA contrast.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #d48806;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Matching backend</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">Gradient or clean top bar, themed views and a full dark mode, with WCAG AA contrast.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #7c6bff;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Three themes</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Plain White, Gentle Gradient or Dark. Particle colors adapt to light backgrounds.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #6b5bff;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Three themes</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">Plain White, Gentle Gradient or Dark. Particle colors adapt to light backgrounds.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #22c55e;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Database pages</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Selector and manager get the same look when loaded server-wide.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #16a34a;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Database pages</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">The database selector and manager get the same look when loaded server-wide.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #0ea5e9;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Safe by design</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">The background never blocks sign-in. Any error falls back to defaults.</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #0284c7;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Safe by design</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">The background never blocks sign-in. Any error falls back to safe defaults.</p>
         </div>
-        <div class="col-md-6 col-lg-3" style="margin-bottom:16px;">
-            <div style="height:100%;padding:18px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;border-top:4px solid #f97316;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h5 style="margin:0 0 6px;font-weight:700;">Light on resources</h5>
-                <p style="margin:0;font-size:14px;color:#5b678f;">Pauses in hidden tabs, caps resolution, respects "reduce motion".</p>
-            </div>
+        <div style="flex:1 1 220px;padding:18px;border-radius:14px;border:1px solid #d6dbee;border-top:5px solid #ea580c;background-color:#ffffff;">
+            <h4 style="margin:0 0 6px;font-size:17px;font-weight:800;color:#1c2240;">Light on resources</h4>
+            <p style="margin:0;font-size:14px;color:#3d4670;">Pauses in hidden tabs, caps the resolution and respects "reduce motion".</p>
         </div>
     </div>
 
     <!-- ========================== Previews ========================== -->
-    <h2 style="text-align:center;margin:30px 0 18px;font-size:26px;font-weight:800;letter-spacing:-.02em;">Effect previews</h2>
-    <div class="row">
-        <div class="col-md-4" style="margin-bottom:18px;text-align:center;">
-            <img src="preview_orbit_light.jpg" alt="Orbit Field, Plain White theme" class="img-fluid" style="border-radius:12px;border:1px solid #e3e7f5;box-shadow:0 8px 22px rgba(35,42,90,.10);"/>
-            <p style="margin:8px 0 0;font-size:13px;color:#5b678f;"><b style="color:#1c2240;">Orbit Field</b> · Plain White</p>
+    <h2 style="text-align:center;margin:44px 0 20px;font-size:28px;font-weight:800;letter-spacing:-.02em;color:#1c2240;">Effect previews</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;">
+        <div style="flex:1 1 300px;text-align:center;">
+            <img src="preview_orbit_light.jpg" alt="Orbit Field, Plain White theme" style="width:100%;height:auto;border-radius:12px;border:1px solid #d6dbee;"/>
+            <p style="margin:8px 0 0;font-size:14px;color:#3d4670;"><b style="color:#1c2240;">Orbit Field</b> · Plain White</p>
         </div>
-        <div class="col-md-4" style="margin-bottom:18px;text-align:center;">
-            <img src="preview_orbit_dark.jpg" alt="Orbit Field, Dark theme" class="img-fluid" style="border-radius:12px;box-shadow:0 8px 22px rgba(35,42,90,.18);"/>
-            <p style="margin:8px 0 0;font-size:13px;color:#5b678f;"><b style="color:#1c2240;">Orbit Field</b> · Dark</p>
+        <div style="flex:1 1 300px;text-align:center;">
+            <img src="preview_orbit_dark.jpg" alt="Orbit Field, Dark theme" style="width:100%;height:auto;border-radius:12px;border:1px solid #d6dbee;"/>
+            <p style="margin:8px 0 0;font-size:14px;color:#3d4670;"><b style="color:#1c2240;">Orbit Field</b> · Dark</p>
         </div>
-        <div class="col-md-4" style="margin-bottom:18px;text-align:center;">
-            <img src="preview_mesh.jpg" alt="Drifting Mesh, Dark theme" class="img-fluid" style="border-radius:12px;box-shadow:0 8px 22px rgba(35,42,90,.18);"/>
-            <p style="margin:8px 0 0;font-size:13px;color:#5b678f;"><b style="color:#1c2240;">Drifting Mesh</b> · Dark</p>
+        <div style="flex:1 1 300px;text-align:center;">
+            <img src="preview_mesh.jpg" alt="Drifting Mesh, Dark theme" style="width:100%;height:auto;border-radius:12px;border:1px solid #d6dbee;"/>
+            <p style="margin:8px 0 0;font-size:14px;color:#3d4670;"><b style="color:#1c2240;">Drifting Mesh</b> · Dark</p>
         </div>
     </div>
 
-    <!-- ======================== Configuration ======================= -->
-    <h2 style="text-align:center;margin:30px 0 6px;font-size:26px;font-weight:800;letter-spacing:-.02em;">Configuration</h2>
-    <p style="text-align:center;margin:0 0 18px;color:#5b678f;">Open <b style="color:#1c2240;">Settings &rarr; Aurora Theme</b> (administrators). Save, then reload the browser for backend changes.</p>
-    <div style="border-radius:14px;overflow:hidden;border:1px solid #e3e3f5;box-shadow:0 6px 20px rgba(35,42,90,.05);">
-        <table class="table" style="margin:0;font-size:14px;">
+    <!-- ======================== Documentation ======================= -->
+    <div style="margin-top:48px;padding:6px 0 0;border-top:3px solid #4a3aeb;">
+        <h2 style="text-align:center;margin:28px 0 6px;font-size:30px;font-weight:800;letter-spacing:-.02em;color:#1c2240;">Documentation</h2>
+        <p style="text-align:center;margin:0 0 24px;color:#3d4670;">Everything you need to install, configure and troubleshoot Aurora.</p>
+    </div>
+
+    <!-- Step 1: Installation -->
+    <div style="padding:22px 24px;border-radius:16px;border:1px solid #d6dbee;background-color:#f8f9fd;">
+        <h3 style="margin:0 0 12px;font-size:21px;font-weight:800;color:#1c2240;"><span style="display:inline-block;width:32px;height:32px;margin-right:8px;border-radius:50%;background-color:#4a3aeb;color:#ffffff;text-align:center;line-height:32px;font-size:16px;">1</span>Installation</h3>
+        <ol style="margin:0;padding-left:22px;color:#1c2240;line-height:1.9;">
+            <li style="color:#1c2240;">Copy the <code style="padding:2px 6px;border-radius:5px;background-color:#e8e6ff;color:#3a2bcf;">sk_aurora_theme</code> folder into your Odoo addons path.</li>
+            <li style="color:#1c2240;">Restart the Odoo server, then go to <b style="color:#1c2240;">Apps &rarr; Update Apps List</b>.</li>
+            <li style="color:#1c2240;">Search for <b style="color:#1c2240;">Aurora Backend Theme</b> and click <b style="color:#1c2240;">Activate</b>.</li>
+            <li style="color:#1c2240;">Optional: install the OCA <b style="color:#1c2240;">web_responsive</b> module for the full-screen app menu dashboard.</li>
+        </ol>
+    </div>
+
+    <!-- Step 2: Configuration -->
+    <div style="margin-top:18px;padding:22px 24px;border-radius:16px;border:1px solid #d6dbee;background-color:#f8f9fd;">
+        <h3 style="margin:0 0 8px;font-size:21px;font-weight:800;color:#1c2240;"><span style="display:inline-block;width:32px;height:32px;margin-right:8px;border-radius:50%;background-color:#4a3aeb;color:#ffffff;text-align:center;line-height:32px;font-size:16px;">2</span>Configuration</h3>
+        <p style="margin:0 0 14px;color:#1c2240;">
+            Go to <b style="color:#1c2240;">Settings &rarr; Aurora Theme</b> (administrators only). The form has four tabs.
+            <b style="color:#c0183a;">After saving, reload the browser</b> so the backend picks up the changes.
+        </p>
+        <table style="width:100%;border-collapse:collapse;font-size:14px;background-color:#ffffff;">
             <tbody>
-                <tr><td style="width:150px;padding:12px 16px;background:#f3f1ff;font-weight:700;color:#5b4bff;border-color:#eceef7;">General</td><td style="padding:12px 16px;border-color:#eceef7;">Animated background on/off · Effect (Orbit Field or Drifting Mesh) · Theme (Plain White, Gentle Gradient, Dark)</td></tr>
-                <tr><td style="padding:12px 16px;background:#f3f1ff;font-weight:700;color:#5b4bff;border-color:#eceef7;">Login Page</td><td style="padding:12px 16px;border-color:#eceef7;">Default Odoo or Custom login · Centered or split layout · Title, subtitle, company logo</td></tr>
-                <tr><td style="padding:12px 16px;background:#f3f1ff;font-weight:700;color:#5b4bff;border-color:#eceef7;">Backend</td><td style="padding:12px 16px;border-color:#eceef7;">Backend theme on/off · Top bar Gradient or Clean</td></tr>
-                <tr><td style="padding:12px 16px;background:#f3f1ff;font-weight:700;color:#5b4bff;border-color:#eceef7;">Effects</td><td style="padding:12px 16px;border-color:#eceef7;">3 colors and color mode · Particle shape, count (up to 20,000), size, opacity · Ring, waves, follow speed · Auto animate, click burst, intro · Mesh density and speed</td></tr>
+                <tr>
+                    <td style="width:150px;padding:12px 14px;border:1px solid #d6dbee;background-color:#ece9ff;color:#3a2bcf;font-weight:800;vertical-align:top;">General</td>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;">
+                        <b style="color:#1c2240;">Animated Background</b> on/off · <b style="color:#1c2240;">Effect</b>: Orbit Field or Drifting Mesh ·
+                        <b style="color:#1c2240;">Theme</b>: Plain White, Gentle Gradient or Dark
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ece9ff;color:#3a2bcf;font-weight:800;vertical-align:top;">Login Page</td>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;">
+                        <b style="color:#1c2240;">Login Page</b>: Default Odoo or Custom · <b style="color:#1c2240;">Page Layout</b>: centered or split ·
+                        <b style="color:#1c2240;">Title</b>, <b style="color:#1c2240;">Subtitle</b> and <b style="color:#1c2240;">Show Company Logo</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ece9ff;color:#3a2bcf;font-weight:800;vertical-align:top;">Backend</td>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;">
+                        <b style="color:#1c2240;">Backend Theme</b> on/off · <b style="color:#1c2240;">Top Bar</b>: Gradient or Clean
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ece9ff;color:#3a2bcf;font-weight:800;vertical-align:top;">Effects</td>
+                    <td style="padding:12px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;">
+                        <b style="color:#1c2240;">Colors</b>: Color 1, 2 and 3, color mode and color speed<br/>
+                        <b style="color:#1c2240;">Particles</b>: shape, count (up to 20,000), size, variance, depth, pulse speed, opacity<br/>
+                        <b style="color:#1c2240;">Field and Motion</b>: magnet and ring radius, wave speed, amplitude and count, follow speed, field strength, ambient, rotation<br/>
+                        <b style="color:#1c2240;">Behaviour</b>: auto animate, interactive, click burst, intro animation<br/>
+                        <b style="color:#1c2240;">Particle Network</b> (Drifting Mesh only): max particles and speed
+                    </td>
+                </tr>
             </tbody>
         </table>
     </div>
 
-    <!-- ================= Installation + Database pages ================= -->
-    <div class="row" style="margin-top:28px;">
-        <div class="col-md-6" style="margin-bottom:16px;">
-            <div style="height:100%;padding:20px 22px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h4 style="margin:0 0 10px;font-weight:800;">Installation</h4>
-                <ol style="margin:0;padding-left:20px;color:#5b678f;line-height:1.8;">
-                    <li>Copy <code>sk_aurora_theme</code> into your addons path.</li>
-                    <li>Restart Odoo and update the apps list.</li>
-                    <li>Install <b style="color:#1c2240;">SK Aurora Theme</b>.</li>
-                    <li>Optional: install OCA <b style="color:#1c2240;">web_responsive</b> for the app menu dashboard.</li>
-                </ol>
-            </div>
-        </div>
-        <div class="col-md-6" style="margin-bottom:16px;">
-            <div style="height:100%;padding:20px 22px;border-radius:14px;border:1px solid #e8eaf7;background:#fff;box-shadow:0 6px 18px rgba(35,42,90,.06);">
-                <h4 style="margin:0 0 10px;font-weight:800;">Theme the database pages <span style="font-size:12px;font-weight:600;color:#5b678f;">(optional)</span></h4>
-                <p style="margin:0 0 10px;color:#5b678f;font-size:14px;">Load the module server-wide, then restart:</p>
-                <pre style="margin:0 0 8px;padding:12px 14px;border-radius:10px;background:#1c1f3d;color:#e6e4ff;font-size:13px;">[options]
+    <!-- Step 3: Database pages -->
+    <div style="margin-top:18px;padding:22px 24px;border-radius:16px;border:1px solid #d6dbee;background-color:#f8f9fd;">
+        <h3 style="margin:0 0 8px;font-size:21px;font-weight:800;color:#1c2240;"><span style="display:inline-block;width:32px;height:32px;margin-right:8px;border-radius:50%;background-color:#4a3aeb;color:#ffffff;text-align:center;line-height:32px;font-size:16px;">3</span>Theme the database pages <span style="font-size:13px;font-weight:700;color:#3d4670;">(optional)</span></h3>
+        <p style="margin:0 0 10px;color:#1c2240;">To theme the database selector and manager, load the module server-wide in your Odoo config file, then restart:</p>
+        <pre style="margin:0 0 10px;padding:14px 16px;border-radius:10px;background-color:#1c1f3d;color:#ffffff;font-size:14px;white-space:pre-wrap;">[options]
 server_wide_modules = base,web,sk_aurora_theme</pre>
-                <p style="margin:0;color:#5b678f;font-size:13px;">Or use <code>--load=base,web,sk_aurora_theme</code>. These pages use the Plain White theme.</p>
-            </div>
-        </div>
+        <p style="margin:0;color:#1c2240;font-size:14px;">Or start Odoo with <code style="padding:2px 6px;border-radius:5px;background-color:#e8e6ff;color:#3a2bcf;">--load=base,web,sk_aurora_theme</code>. These pages always use the Plain White theme.</p>
     </div>
 
-    <!-- ===================== Troubleshooting ===================== -->
-    <h2 style="text-align:center;margin:22px 0 16px;font-size:26px;font-weight:800;letter-spacing:-.02em;">Quick fixes</h2>
-    <div style="border-radius:14px;overflow:hidden;border:1px solid #e3e3f5;">
-        <table class="table" style="margin:0;font-size:14px;">
-            <tbody>
-                <tr><td style="width:40%;padding:11px 16px;font-weight:600;border-color:#eceef7;">Backend unchanged after saving</td><td style="padding:11px 16px;color:#5b678f;border-color:#eceef7;">Reload the browser. The Dark theme loads different asset bundles.</td></tr>
-                <tr><td style="padding:11px 16px;font-weight:600;border-color:#eceef7;">Console shows a settings HTTP error</td><td style="padding:11px 16px;color:#5b678f;border-color:#eceef7;">Restart Odoo and upgrade the module to register <code>/sk_aurora_theme/settings</code>.</td></tr>
-                <tr><td style="padding:11px 16px;font-weight:600;border-color:#eceef7;">Mesh shows instead of Orbit Field</td><td style="padding:11px 16px;color:#5b678f;border-color:#eceef7;">The browser has no WebGL2, so the 2D fallback is used.</td></tr>
-                <tr><td style="padding:11px 16px;font-weight:600;border-color:#eceef7;">Background still or slow</td><td style="padding:11px 16px;color:#5b678f;border-color:#eceef7;">The OS "reduce motion" setting is on.</td></tr>
-                <tr><td style="padding:11px 16px;font-weight:600;border-color:#eceef7;">Login page looks mixed</td><td style="padding:11px 16px;color:#5b678f;border-color:#eceef7;">Keep only one module that changes the login layout.</td></tr>
-            </tbody>
-        </table>
-    </div>
+    <!-- Troubleshooting -->
+    <h3 style="margin:34px 0 12px;font-size:22px;font-weight:800;color:#1c2240;">Troubleshooting</h3>
+    <table style="width:100%;border-collapse:collapse;font-size:14px;background-color:#ffffff;">
+        <thead>
+            <tr>
+                <th style="width:40%;padding:11px 14px;border:1px solid #d6dbee;background-color:#1c1f3d;color:#ffffff;text-align:left;font-weight:800;">Problem</th>
+                <th style="padding:11px 14px;border:1px solid #d6dbee;background-color:#1c1f3d;color:#ffffff;text-align:left;font-weight:800;">Fix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;font-weight:700;">Backend unchanged after saving</td><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#3d4670;">Reload the browser. The Dark theme loads different asset bundles.</td></tr>
+            <tr><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#f8f9fd;color:#1c2240;font-weight:700;">Console shows a settings HTTP error</td><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#f8f9fd;color:#3d4670;">Restart Odoo and upgrade the module to register <code style="padding:2px 6px;border-radius:5px;background-color:#e8e6ff;color:#3a2bcf;">/sk_aurora_theme/settings</code>.</td></tr>
+            <tr><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;font-weight:700;">Mesh shows instead of Orbit Field</td><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#3d4670;">The browser has no WebGL2, so the 2D fallback is used.</td></tr>
+            <tr><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#f8f9fd;color:#1c2240;font-weight:700;">Background is still or slow</td><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#f8f9fd;color:#3d4670;">The operating system's "reduce motion" setting is on.</td></tr>
+            <tr><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#1c2240;font-weight:700;">Login page looks mixed</td><td style="padding:11px 14px;border:1px solid #d6dbee;background-color:#ffffff;color:#3d4670;">Keep only one installed module that changes the login layout.</td></tr>
+        </tbody>
+    </table>
 
-    <!-- ========================= Footer ========================= -->
-    <div style="margin:36px 0 10px;padding:22px 24px;border-radius:18px;text-align:center;background:linear-gradient(135deg,#5b4bff 0%,#00b3d6 100%);color:#fff;box-shadow:0 14px 34px rgba(91,75,255,.25);">
-        <h4 style="margin:0 0 6px;font-weight:800;color:#fff;">Need help or a custom theme?</h4>
-        <p style="margin:0 0 4px;color:#eef;">Softkul Technology · <a href="mailto:softkultechnology@gmail.com" style="color:#fff;font-weight:700;text-decoration:underline;">softkultechnology@gmail.com</a></p>
-        <p style="margin:0;font-size:12px;color:rgba(255,255,255,.8);">Orbit Field is an OWL adaptation of the "Antigravity" component from React Bits (reactbits.dev).</p>
+    <!-- ========================= Support ========================= -->
+    <div style="margin:40px 0 10px;padding:26px 24px;border-radius:18px;text-align:center;background-color:#3a2bcf;background-image:linear-gradient(135deg,#4a3aeb 0%,#0077a3 100%);">
+        <h3 style="margin:0 0 8px;font-size:22px;font-weight:800;color:#ffffff;">Need help or a custom theme?</h3>
+        <p style="margin:0 0 6px;font-size:16px;color:#ffffff;">Softkul Technology · <a href="mailto:softkultechnology@gmail.com" style="color:#ffffff;font-weight:800;text-decoration:underline;">softkultechnology@gmail.com</a></p>
+        <p style="margin:0;font-size:13px;color:#ffffff;">Orbit Field is an OWL adaptation of the "Antigravity" component from React Bits (reactbits.dev).</p>
     </div>
 </section>
