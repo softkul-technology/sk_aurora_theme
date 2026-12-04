@@ -1,7 +1,7 @@
 # Copyright 2026 Salman Malik
 # License LGPL-3 (https://www.gnu.org/licenses/lgpl).
 {
-    "name": "SK Aurora Theme",
+    "name": "Aurora Login & Backend",
     "summary": "Themed backend plus login, sign up, password reset and database "
     "pages with interactive OWL backgrounds",
     "version": "19.0.1.0.0",
